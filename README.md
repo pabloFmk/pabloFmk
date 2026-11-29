@@ -4,7 +4,7 @@
 
 ---
 
-i am student of computer engineer
+Bem vindo ao meu perfil,prazer eu sou o pablo estudante de engenharia da computação, 
 
 ---
 
