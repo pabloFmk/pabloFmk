@@ -4,7 +4,11 @@
 
 ---
 
-Bem vindo ao meu perfil,prazer eu sou o pablo estudante de engenharia da computação, 
+### Olá, eu sou o [Seu Nome] 👋
+
+**Engenheiro da Computação** com foco em desenvolvimento **Back-end**, arquitetura de sistemas e engenharia de dados. Tenho base sólida na construção de APIs robustas, modelagem de bancos de dados relacionais e aplicação de boas práticas de Engenharia de Software e Orientação a Objetos.
+
+---
 
 ---
 
